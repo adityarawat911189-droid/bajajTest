@@ -1,0 +1,15 @@
+# Build target
+target/
+
+# Local Maven binaries
+apache-maven-3.9.6/
+
+# IDE files
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+*.log
+*.zip
+bin/
